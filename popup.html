@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Focus Breaker</title>
+    <style>
+      body { font-family: Arial, sans-serif; width:320px; padding:12px; box-sizing:border-box; }
+      textarea { width:100%; box-sizing:border-box; font-family:monospace; }
+      label { display:block; margin-bottom:6px; }
+      .small { font-size:12px; color:#555; }
+    </style>
+  </head>
+  <body>
+    <h3 style="margin:0 0 8px 0;">Focus Breaker</h3>
+
+    <label>Shorts before break:
+      <input id="n" type="number" min="1" value="3" style="width:60px; margin-left:8px;">
+    </label>
+
+    <label style="margin-top:10px;">Educational video links (one per line):
+      <div class="small">Example: https://www.youtube.com/watch?v=5MgBikgcWnY</div>
+      <textarea id="videos" rows="8"></textarea>
+    </label>
+
+    <div style="margin-top:10px;">
+      <button id="save">Save</button>
+      <button id="reset" style="margin-left:8px;">Reset Count</button>
+    </div>
+
+    <!-- external script only -->
+    <script src="popup.js"></script>
+  </body>
+</html>
