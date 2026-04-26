@@ -7,6 +7,8 @@ document.addEventListener('DOMContentLoaded', () => {
     input.value = res.triggerN || 3;
     videos.value = (res.eduVideos && res.eduVideos.length) ? res.eduVideos.join('\n') : '';
   });
+  
+
 
   document.getElementById('save').addEventListener('click', () => {
     const arr = videos.value.split('\n').map(s => s.trim()).filter(s => s);
